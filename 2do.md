@@ -5,6 +5,7 @@
 * Fadeout across the field. (protocol) (Olav)
 * Ledtime (time the led is turned on) is missing in packet. (Herman)
 * Proper delays ledtime and rest. (should be possible ledtime is shorter than rest and vice versa) (Olav & Herman)
+* Code for basic functions for A1, A2, A3.
 
 * Interaction modes. 
 * Build OlavPIXI (the control station)
