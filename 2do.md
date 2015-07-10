@@ -6,6 +6,7 @@
 * Ledtime (time the led is turned on) is missing in packet. (Herman)
 * Proper delays ledtime and rest. (should be possible ledtime is shorter than rest and vice versa) (Olav & Herman)
 * Code for basic functions for A1, A2, A3.
+* Solar, does it charge?
 
 * Interaction modes. 
 * Build OlavPIXI (the control station)
