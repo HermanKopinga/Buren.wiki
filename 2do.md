@@ -1,4 +1,4 @@
-* Implement sleep & periodic check for darkness (ldr with voltage divider on A5) , if dark wake up. (Herman)
+* Implement sleep & periodic check for darkness (ldr with voltage divider on A5) , if dark wake up. (Herman) (testmode where a MonkeyLives will keep it awake despite light level)
 * Implement battery status through special packet & leds (red, orange & green with delay). (Olav)
 * RGB colors for dummies. (Olav)
 * Fadein, fadeout etc. in the PIXI (Herman & Olav)
